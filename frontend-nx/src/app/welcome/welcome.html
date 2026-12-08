@@ -1,0 +1,82 @@
+<main class="welcome">
+  <section class="welcome__hero" aria-labelledby="welcome-title">
+    <div class="brand" aria-label="Lightweight Messaging">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img">
+          <path d="M9 9.5h22v16H18l-7 5v-5H9z" />
+          <path d="m15 16 5 4 5-4" />
+        </svg>
+      </span>
+      <span>Lightweight Messaging</span>
+    </div>
+
+    <div class="welcome__copy">
+      <span class="eyebrow">A calmer place to connect</span>
+      <h1 id="welcome-title">Conversation,<br /><span>without the noise.</span></h1>
+      <p>
+        A simple desktop messenger designed to keep you close to the people
+        who matter—without getting in the way.
+      </p>
+    </div>
+
+    <div class="feature-list" aria-label="Application features">
+      @for (feature of features; track feature.title) {
+        <article class="feature">
+          <span class="feature__check" aria-hidden="true">
+            <svg viewBox="0 0 20 20"><path d="m5.5 10 3 3 6-6" /></svg>
+          </span>
+          <div>
+            <h2>{{ feature.title }}</h2>
+            <p>{{ feature.description }}</p>
+          </div>
+        </article>
+      }
+    </div>
+
+    <p class="welcome__footer">Built for your desktop. Designed for focus.</p>
+  </section>
+
+  <section class="welcome__visual" aria-label="Messaging preview">
+    <div class="orb orb--one"></div>
+    <div class="orb orb--two"></div>
+    <div class="preview">
+      <header class="preview__header">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Messages</span>
+        <span class="preview__status" aria-hidden="true"></span>
+      </header>
+
+      <div class="conversation">
+        <div class="conversation__day">Today</div>
+        <div class="message message--incoming">
+          <span class="avatar">AM</span>
+          <p>Hey! Ready when you are.</p>
+        </div>
+        <div class="message message--outgoing">
+          <p>Perfect, let’s keep it simple.</p>
+          <span class="message__time">10:42</span>
+        </div>
+        <div class="message message--incoming">
+          <span class="avatar">AM</span>
+          <p>That’s exactly what I was hoping for.</p>
+        </div>
+      </div>
+
+      <div class="composer" aria-hidden="true">
+        <span>Write a message...</span>
+        <span class="composer__send">
+          <svg viewBox="0 0 24 24"><path d="m5 12 14-7-5 14-2-5z" /></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="signal-card">
+      <span class="signal-card__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M5 12.5 10 17 19 7.5" />
+        </svg>
+      </span>
+      <span><strong>All set</strong>Your messages are ready</span>
+    </div>
+  </section>
+</main>
